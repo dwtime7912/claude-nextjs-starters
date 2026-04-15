@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Claude Code 로컬 설정
+.claude/
+
+# Playwright MCP 아티팩트
+.playwright-mcp/
+dashboard_snapshot.md
+*.png
