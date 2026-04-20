@@ -24,8 +24,8 @@ export function Providers({ children }: ProvidersProps) {
     >
       <TooltipProvider>
         {children}
-        <Toaster richColors position="top-right" />
       </TooltipProvider>
+      <Toaster richColors position="top-right" />
     </ThemeProvider>
   )
 }

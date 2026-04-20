@@ -16,7 +16,7 @@ export function Footer() {
     <footer className="mt-auto bg-background">
       <div className="container mx-auto px-4">
         <Separator />
-        <div className="flex flex-col items-center justify-between gap-4 py-6 pb-12 sm:flex-row sm:pb-6">
+        <div className="flex flex-col items-center justify-between gap-4 pt-6 pb-12 sm:flex-row sm:pb-6">
           <p className="text-sm text-muted-foreground">
             © {new Date().getFullYear()} StarterKit. Built with modern web technologies.
           </p>

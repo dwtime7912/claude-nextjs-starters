@@ -4,6 +4,7 @@ import { Badge } from '@/components/ui/badge'
 import { Card, CardContent } from '@/components/ui/card'
 import { Separator } from '@/components/ui/separator'
 import { Bell, CheckCheck, User, FileText, AlertCircle, Settings } from 'lucide-react'
+import { cn } from '@/lib/utils'
 
 const notifications = [
   {
@@ -75,9 +76,10 @@ export default function NotificationsPage() {
             return (
               <div key={notification.id}>
                 <div
-                  className={`flex items-start gap-4 p-4 transition-colors hover:bg-muted/50 ${
-                    !notification.read ? 'bg-muted/30' : ''
-                  }`}
+                  className={cn(
+                    'flex items-start gap-4 p-4 transition-colors hover:bg-muted/50',
+                    !notification.read && 'bg-muted/30'
+                  )}
                 >
                   <div className="mt-0.5 flex size-9 shrink-0 items-center justify-center rounded-full bg-muted">
                     <Icon className="size-4 text-muted-foreground" />

@@ -11,6 +11,15 @@ const stats = [
   { label: '평균 체류 시간', value: '2m 14s', change: '+5%', up: true, icon: Clock },
 ]
 
+type BadgeVariant = 'default' | 'secondary' | 'outline' | 'destructive'
+
+const trafficSources: { source: string; percent: number; badge: BadgeVariant }[] = [
+  { source: '검색 엔진', percent: 52, badge: 'default' },
+  { source: '직접 방문', percent: 28, badge: 'secondary' },
+  { source: '소셜 미디어', percent: 13, badge: 'outline' },
+  { source: '기타', percent: 7, badge: 'outline' },
+]
+
 export default function AnalyticsPage() {
   return (
     <div className="space-y-6">
@@ -56,16 +65,11 @@ export default function AnalyticsPage() {
           <CardTitle className="text-base">트래픽 소스</CardTitle>
         </CardHeader>
         <CardContent className="space-y-4">
-          {[
-            { source: '검색 엔진', percent: 52, badge: 'default' },
-            { source: '직접 방문', percent: 28, badge: 'secondary' },
-            { source: '소셜 미디어', percent: 13, badge: 'outline' },
-            { source: '기타', percent: 7, badge: 'outline' },
-          ].map((row) => (
+          {trafficSources.map((row) => (
             <div key={row.source} className="space-y-1">
               <div className="flex items-center justify-between text-sm">
                 <div className="flex items-center gap-2">
-                  <Badge variant={row.badge as 'default' | 'secondary' | 'outline'}>
+                  <Badge variant={row.badge}>
                     {row.source}
                   </Badge>
                 </div>

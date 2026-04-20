@@ -87,7 +87,7 @@ export default function HomePage() {
             </Link>
           </Button>
           <Button variant="outline" size="lg" asChild>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+            <a href="https://github.com/your-repo" target="_blank" rel="noopener noreferrer">
               <ExternalLink className="mr-2 size-4" />
               GitHub
             </a>
