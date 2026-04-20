@@ -88,7 +88,7 @@ export default function DashboardPage() {
                 <Button size="lg">Large</Button>
                 <Button size="default">Default</Button>
                 <Button size="sm">Small</Button>
-                <Button size="icon"><Plus className="size-4" /></Button>
+                <Button size="icon" aria-label="추가"><Plus className="size-4" /></Button>
               </div>
             </div>
           </TabsContent>

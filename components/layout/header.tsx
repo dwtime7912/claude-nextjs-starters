@@ -56,9 +56,8 @@ export function Header() {
           {/* 모바일 메뉴 */}
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="icon" className="size-9 md:hidden">
+              <Button variant="ghost" size="icon" className="size-9 md:hidden" aria-label="메뉴 열기">
                 <Menu className="size-4" />
-                <span className="sr-only">메뉴 열기</span>
               </Button>
             </SheetTrigger>
             <SheetContent side="right" className="w-64">

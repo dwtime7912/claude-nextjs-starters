@@ -16,6 +16,7 @@ export function Logo({ className, iconOnly = false }: LogoProps) {
     <Link
       href="/"
       className={cn('flex items-center gap-2 font-semibold', className)}
+      aria-label={iconOnly ? 'StarterKit 홈으로 이동' : undefined}
     >
       <div className="flex size-8 items-center justify-center rounded-md bg-primary text-primary-foreground">
         <Layers className="size-4" />
