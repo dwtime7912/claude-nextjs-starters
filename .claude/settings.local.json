@@ -1,0 +1,50 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx shadcn@latest add card badge separator avatar skeleton --overwrite)",
+      "Bash(npx shadcn@latest add input label textarea select checkbox switch --overwrite)",
+      "Bash(npx shadcn@latest add dialog sheet tooltip popover dropdown-menu alert sonner --overwrite)",
+      "Bash(npx shadcn@latest add navigation-menu breadcrumb tabs --overwrite)",
+      "Bash(npx shadcn@latest add table accordion progress --overwrite)",
+      "Bash(rm:*)",
+      "Bash(node *)",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_console_messages",
+      "mcp__playwright__browser_snapshot",
+      "mcp__playwright__browser_hover",
+      "mcp__playwright__browser_resize",
+      "mcp__playwright__browser_evaluate",
+      "Bash(git -C \"D:/Study/Vibe Coding/Claude/JimCoding/claude-nextjs-starters\" config user.name)",
+      "Bash(git -C \"D:/Study/Vibe Coding/Claude/JimCoding/claude-nextjs-starters\" log --oneline -5)",
+      "Bash(git *)",
+      "Bash(npx tsc *)",
+      "Bash(powershell -NonInteractive -File \"D:\\\\Study\\\\Vibe Coding\\\\Claude\\\\JimCoding\\\\claude-nextjs-starters\\\\.claude\\\\notify.ps1\" *)",
+      "PowerShell(echo '{\"message\":\"테스트: 한글 알림이 정상 표시됩니다\"}' | powershell -NonInteractive -File \"D:\\\\Study\\\\Vibe Coding\\\\Claude\\\\JimCoding\\\\claude-nextjs-starters\\\\.claude\\\\notify.ps1\" -Type Notification)"
+    ]
+  },
+  "hooks": {
+    "Notification": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NonInteractive -File \"D:\\Study\\Vibe Coding\\Claude\\JimCoding\\claude-nextjs-starters\\.claude\\notify.ps1\" -Type Notification"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NonInteractive -File \"D:\\Study\\Vibe Coding\\Claude\\JimCoding\\claude-nextjs-starters\\.claude\\notify.ps1\" -Type Stop"
+          }
+        ]
+      }
+    ]
+  }
+}

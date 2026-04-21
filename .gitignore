@@ -41,7 +41,7 @@ yarn-error.log*
 next-env.d.ts
 
 # Claude Code 로컬 설정
-.claude/settings.local.json
+##.claude/settings.local.json
 
 # Playwright MCP 아티팩트
 .playwright-mcp/
